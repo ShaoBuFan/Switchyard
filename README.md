@@ -65,7 +65,7 @@ flowchart TB
 
   Console --> API
   API --> PG
-  API -. "配置快照 + pub/sub" .-> GW
+  API -.->|配置快照 + pub/sub| GW
   Dev --> GW
   GW --> Redis
   GW --> PG
